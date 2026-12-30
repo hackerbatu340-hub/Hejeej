@@ -1,0 +1,1 @@
+Gradle wrapper jar/scripts are not bundled. Open the project in Android Studio and use its Gradle wrapper, or generate wrapper files with: gradle wrapper --gradle-version 8.9
